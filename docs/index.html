@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biotech Claims Check</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#222;line-height:1.5}
+  h1{margin-bottom:0} .sub{color:#666;margin-top:4px}
+  table{border-collapse:collapse;width:100%;font-size:14px;margin-top:16px}
+  th,td{border-bottom:1px solid #eee;padding:8px;text-align:left}
+  th{background:#fafafa}
+  .High{color:#c62828;font-weight:600}.Medium{color:#b28704;font-weight:600}.Low{color:#2e7d32;font-weight:600}
+  img{max-width:100%;margin-top:20px} a{color:#1565c0}
+</style>
+</head>
+<body>
+<h1>Biotech Claims Check</h1>
+<p class="sub">Scoring health and beauty marketing claims for scientific and regulatory risk · by Aarya Moharana</p>
+<p>Each claim is scored on <b>claim strength</b>, <b>evidence level</b> and <b>regulatory flag</b> (ASCI and FSSAI).
+Risk = C × (3 − E) + 2 × R. <a href="https://github.com/aaryamrna21/biotech-claims-check/blob/main/RUBRIC.md">See the rubric</a>.</p>
+<img src="risk_chart.png" alt="Risk scorecard chart">
+<table id="t"><thead><tr><th>Brand</th><th>Category</th><th>Claim</th><th>Risk</th><th>Note</th></tr></thead><tbody></tbody></table>
+<p class="sub">Illustrative, anonymised sample data. This is not medical or legal advice.
+<a href="https://github.com/aaryamrna21/biotech-claims-check">View on GitHub</a></p>
+<script>
+fetch('claims_scored.csv').then(r=>r.text()).then(txt=>{
+  const rows=txt.trim().split('\n').map(l=>l.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map(c=>c.replace(/,$/,'').replace(/^"|"$/g,'')));
+  const h=rows.shift(), ix=n=>h.indexOf(n), tb=document.querySelector('#t tbody');
+  rows.forEach(r=>{const tr=document.createElement('tr');
+    [r[ix('brand')],r[ix('category')],r[ix('claim_text')]].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.appendChild(td)});
+    const rk=document.createElement('td');rk.className=r[ix('risk_band')];rk.textContent=r[ix('risk_score')]+' · '+r[ix('risk_band')];tr.appendChild(rk);
+    const nt=document.createElement('td');nt.textContent=r[ix('evidence_note')];tr.appendChild(nt);tb.appendChild(tr);});
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+id,brand,category,product,claim_text,claim_strength,evidence_level,regulatory_flag,evidence_note,sources,risk_score,risk_band
+9,Brand I,Apple cider vinegar,Gummy,Melts belly fat,3,0,2,No good evidence; exaggerated weight-loss claim,TODO,13,High
+6,Brand F,Biotin,Gummy,Stops hair fall,3,0,1,Benefit shown mainly in biotin deficiency,TODO,11,High
+5,Brand E,Ashwagandha,Tablet,Cures anxiety,3,1,2,Disease-cure claim for a supplement,TODO,10,High
+2,Brand B,Probiotic,Drink,Boosts immunity in 7 days,3,1,1,Specific timeline not supported by trials found,TODO,8,High
+12,Brand L,Moringa,Powder,Detoxes your body,2,0,1,'Detox' has no defined measurable outcome,TODO,8,High
+10,Brand J,Niacinamide,Serum,Clinically proven to reduce pores,3,1,1,'Clinically proven' with no study cited,TODO,8,High
+3,Brand C,Collagen,Powder,Reduces wrinkles by 40% in 4 weeks,3,1,1,Small trials; exact % usually from brand-funded study,TODO,8,High
+7,Brand G,Vitamin C,Serum,Brightens skin,2,2,0,Topical vitamin C has moderate evidence,TODO,2,Low
+4,Brand D,Ashwagandha,Gummy,Helps manage everyday stress,1,2,0,Several small RCTs on stress scores,TODO,1,Low
+1,Brand A,Probiotic,Capsule,Supports digestive health,1,2,0,Strain-specific evidence; wording is soft,TODO,1,Low
+11,Brand K,Omega-3,Capsule,Supports heart health,1,2,0,Mixed but supportive evidence; soft wording,TODO,1,Low
+8,Brand H,Whey protein,Powder,Supports muscle recovery after exercise,1,3,0,Well established with resistance training,TODO,0,Low

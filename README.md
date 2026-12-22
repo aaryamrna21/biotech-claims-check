@@ -3,7 +3,7 @@
 **Are health and beauty ads in India backed by science?**
 Developed a small framework that scores the marketing claims for supplements, nutraceuticals and skincare. Each claim is rated on how strong the promise is, how good the scientific evidence is, and whether it may break Indian advertising rules.
 
-Built by **Aarya Moharana**, Final year B.Tech Biotechnology student. This project combines a biotech with marketing: reading the science behind what the product says it does and rewriting the claim so it stays honest and persuasive.
+This project combines a biotech with marketing: reading the science behind what the product says it does and rewriting the claim so it stays honest and persuasive.
 
 🔗 **Live scorecard:** https://aaryamrna21.github.io/biotech-claims-check/
 
